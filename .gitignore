@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.next/
+build/
+dist/
+contracts/
+uploads/
+sample_policies/
+*.log
